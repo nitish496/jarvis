@@ -1,5 +1,11 @@
 # Jarvis
 
+**A voice assistant that works with the apps already on your Mac.**
+
+[Install locally](#install) · [Explore the docs](#running) · [Release history](CHANGELOG.md) · [MIT license](LICENSE)
+
+`macOS` · `Python` · `Voice and keyboard input`
+
 [![Jarvis launch video](docs/jarvis-launch.gif)](docs/jarvis-launch.mp4)
 
 *Launch video, 40 seconds. Click it for the full version with voice and sound.*
